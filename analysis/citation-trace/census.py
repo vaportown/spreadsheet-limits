@@ -65,7 +65,7 @@ SEEDS = {
 }
 EP = "https://www.ebi.ac.uk/europepmc/webservices/rest/"
 OA = "https://api.openalex.org/works"
-UA = "Hraness citation provenance study (https://github.com/hraness/spreadsheet-limits)"
+UA = "Hraness citation provenance study (https://github.com/vaportown/spreadsheet-limits)"
 
 
 def request(url):

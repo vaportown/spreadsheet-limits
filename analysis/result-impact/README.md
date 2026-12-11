@@ -17,7 +17,7 @@ Every one of the 89 articles meeting the file-screen criteria has a versioned XM
 
 Fifteen source papers now have evidence of broader inputs or outputs for a specified result. The ovarian-cancer study supports a restricted input. One study provides a broader upstream source, one accounts for the reported inventory within the short-looking file, and 71 lack evidence to resolve timing. The tests were selected for recoverable evidence. Their yield cannot estimate the prevalence of changed findings. [Machine-readable comparisons](replays.json) · [File-screen sensitivity estimates](sensitivity.tsv) · [Worksheet capacities and file extensions](formats.tsv)
 
-Lal et al. illustrate why some cases remain unresolved. Supplementary Figure 5b labels a heatmap of 10,000 regions. The source sheet supplies 5,269 complete 199-position regions and 44 positions from the next one. The image establishes the intended scope. Its pixels cannot identify the full numerical matrix that generated it. [Supplementary figure, page 23](https://pmc-oa-opendata.s3.amazonaws.com/PMC7940635.1/41467_2021_21765_MOESM1_ESM.pdf#page=23) · [Cell-level evidence](https://hraness.github.io/spreadsheet-limits/case-pmc7940635.html)
+Lal et al. illustrate why some cases remain unresolved. Supplementary Figure 5b labels a heatmap of 10,000 regions. The source sheet supplies 5,269 complete 199-position regions and 44 positions from the next one. The image establishes the intended scope. Its pixels cannot identify the full numerical matrix that generated it. [Supplementary figure, page 23](https://pmc-oa-opendata.s3.amazonaws.com/PMC7940635.1/41467_2021_21765_MOESM1_ESM.pdf#page=23) · [Cell-level evidence](https://vaportown.github.io/spreadsheet-limits/case-pmc7940635.html)
 
 ## Reproduction
 

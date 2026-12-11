@@ -1,6 +1,6 @@
 # Reading the evidence tables
 
-All tabular files use UTF-8 and tab separators unless their metadata specifies otherwise. The article identifier, worksheet or record unit, reader, file version and retrieval date matter when joining them. The [interactive inventory](https://hraness.github.io/spreadsheet-limits/cases.html) exposes the evidence for individual records.
+All tabular files use UTF-8 and tab separators unless their metadata specifies otherwise. The article identifier, worksheet or record unit, reader, file version and retrieval date matter when joining them. The [interactive inventory](https://vaportown.github.io/spreadsheet-limits/cases.html) exposes the evidence for individual records.
 
 | File | Unit and fields |
 |---|---|

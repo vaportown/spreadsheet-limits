@@ -10,7 +10,7 @@ import { renderTaggedPdf } from "./tagged-pdf.mjs";
 const root = fileURLToPath(new URL("../", import.meta.url));
 const work = fs.mkdtempSync(path.join(os.tmpdir(), "spreadsheet-paper-"));
 const docs = path.join(root, "docs");
-const pageURL = "https://hraness.github.io/spreadsheet-limits/paper.html";
+const pageURL = "https://vaportown.github.io/spreadsheet-limits/paper.html";
 
 try {
   const page = fs.readFileSync(path.join(docs, "paper.html"), "utf8");

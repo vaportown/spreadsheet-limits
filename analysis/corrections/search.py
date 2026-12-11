@@ -15,7 +15,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
-UA = "Spreadsheet data integrity research (https://github.com/hraness/spreadsheet-limits)"
+UA = "Spreadsheet data integrity research (https://github.com/vaportown/spreadsheet-limits)"
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 NCBI = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 CROSSREF = "https://api.crossref.org/works"

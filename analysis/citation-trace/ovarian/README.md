@@ -38,4 +38,4 @@ python -c 'import json; assert json.load(open("reproduced.json")) == json.load(o
 python annotation_replay.py inputs/S5.xlsx inputs/S6.csv inputs/CCLE_expression.csv inputs/S7.csv inputs/S8.csv inputs/TCGA-S3.xls inputs/TCGA-S4.xls inputs/DB3.11.4.sqlite inputs/DB3.13.0.sqlite inputs/DB3.14.0.sqlite inputs/DB3.15.0.sqlite > annotation-check.json
 ```
 
-The [archived annotation calculations](annotation-results.json) report all 32 supplementary terms across all three filtering rules and identify the 15 displayed terms. Different BLAS or SciPy builds can differ at floating-point precision. The workflow compares adjusted probabilities within 1e-10. [Hosted calculation](https://github.com/hraness/spreadsheet-limits/actions/runs/46963593461)
+The [archived annotation calculations](annotation-results.json) report all 32 supplementary terms across all three filtering rules and identify the 15 displayed terms. Different BLAS or SciPy builds can differ at floating-point precision. The workflow compares adjusted probabilities within 1e-10. [Hosted calculation](https://github.com/vaportown/spreadsheet-limits/actions/runs/46963593461)

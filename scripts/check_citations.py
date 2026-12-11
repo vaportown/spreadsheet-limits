@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from common import ROOT, rows
 
 TRACE = ROOT / "analysis/citation-trace"
-DOMAIN = "https://hraness.github.io/spreadsheet-limits/"
+DOMAIN = "https://vaportown.github.io/spreadsheet-limits/"
 sys.path.insert(0, str(TRACE))
 from summarize import summary
 

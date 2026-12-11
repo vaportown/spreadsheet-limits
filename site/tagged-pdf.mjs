@@ -13,7 +13,7 @@ export async function renderTaggedPdf(destination) {
       await document.fonts.ready;
       for(const a of document.querySelectorAll("a[href]")){
         const raw=a.getAttribute("href");
-        if (!raw.startsWith("#") && !/^[a-z]+:/i.test(raw)) a.href=new URL(raw,"https://hraness.github.io/spreadsheet-limits/").href;
+        if (!raw.startsWith("#") && !/^[a-z]+:/i.test(raw)) a.href=new URL(raw,"https://vaportown.github.io/spreadsheet-limits/").href;
       }
     });
     await page.pdf({
