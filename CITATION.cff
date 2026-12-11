@@ -6,8 +6,8 @@ authors:
   - name: "Hraness"
 version: 0.3.0
 date-released: 2026-12-02
-url: "https://hraness.github.io/spreadsheet-limits/"
-repository-code: "https://github.com/hraness/spreadsheet-limits"
+url: "https://vaportown.github.io/spreadsheet-limits/"
+repository-code: "https://github.com/vaportown/spreadsheet-limits"
 license: MIT
 keywords:
   - research integrity
@@ -26,4 +26,4 @@ preferred-citation:
   version: "0.3.0"
   institution:
     name: "Hraness"
-  url: "https://hraness.github.io/spreadsheet-limits/paper.html"
+  url: "https://vaportown.github.io/spreadsheet-limits/paper.html"

@@ -6,8 +6,8 @@ import { marked } from "marked";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const out = path.join(root, "docs");
-const repo = "https://github.com/hraness/spreadsheet-limits";
-const site = "https://hraness.github.io/spreadsheet-limits/";
+const repo = "https://github.com/vaportown/spreadsheet-limits";
+const site = "https://vaportown.github.io/spreadsheet-limits/";
 const title = "When published data stop at a spreadsheet limit";
 const paperAuthor = "Benjamin Guo";
 const check = process.argv.includes("--check");

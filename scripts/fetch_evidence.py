@@ -13,7 +13,7 @@ import urllib.request
 from common import boundary_sheets, decisions, LOSS, PROV, rows, save
 
 BASE = "https://pmc-oa-opendata.s3.amazonaws.com/"
-AGENT = "spreadsheet-limits/1.0 (https://github.com/hraness/spreadsheet-limits)"
+AGENT = "spreadsheet-limits/1.0 (https://github.com/vaportown/spreadsheet-limits)"
 
 
 def fetch(url, path):

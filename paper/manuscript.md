@@ -107,7 +107,7 @@ We counted 113 tables whose last populated row was 65,536, about 174 times the a
 
 ![Archive projections under both reading rules and their sampling intervals.](figures/projection.svg)
 
-The affected files included 35 core datasets, 45 tables supporting a particular result, eight reference resources and one ancillary file. Eighteen of the 89 articles had at least 100 OpenAlex citations. Their individual citation counts summed to 6,913, with a citing work counted more than once if it cited several of the 89 articles. [Case roles](../data/role-review.tsv) · [Papers in citation order](https://hraness.github.io/spreadsheet-limits/most-cited.html)
+The affected files included 35 core datasets, 45 tables supporting a particular result, eight reference resources and one ancillary file. Eighteen of the 89 articles had at least 100 OpenAlex citations. Their individual citation counts summed to 6,913, with a citing work counted more than once if it cited several of the 89 articles. [Case roles](../data/role-review.tsv) · [Papers in citation order](https://vaportown.github.io/spreadsheet-limits/most-cited.html)
 
 ### Which published results depended on missing data?
 
@@ -178,7 +178,7 @@ Older Excel formats allow 65,536 rows and 256 columns per worksheet. Newer forma
 
 ## Availability and contributions
 
-Hraness publishes this working paper, its audit tables and its reproduction code in one public repository. Benjamin Guo conducted the study and is the author. He used Claude and Codex to assist with file classification, verification of worksheet extents, source and citation tracing, analysis code, numerical comparisons and manuscript drafting and revision. Independent human adjudication of the case ledger and journal peer review remain outstanding. Hraness releases its code under MIT and its paper, figures and audit tables under CC BY 4.0. Source articles and third-party files retain their own terms. [Source repository](https://github.com/hraness/spreadsheet-limits) · [Reproduction instructions](../README.md) · [Versioned working paper](https://github.com/hraness/spreadsheet-limits/releases/tag/v0.3.0)
+Hraness publishes this working paper, its audit tables and its reproduction code in one public repository. Benjamin Guo conducted the study and is the author. He used Claude and Codex to assist with file classification, verification of worksheet extents, source and citation tracing, analysis code, numerical comparisons and manuscript drafting and revision. Independent human adjudication of the case ledger and journal peer review remain outstanding. Hraness releases its code under MIT and its paper, figures and audit tables under CC BY 4.0. Source articles and third-party files retain their own terms. [Source repository](https://github.com/vaportown/spreadsheet-limits) · [Reproduction instructions](../README.md) · [Versioned working paper](https://github.com/vaportown/spreadsheet-limits/releases/tag/v0.3.0)
 
 ## References
 
